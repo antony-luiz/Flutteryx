@@ -1,0 +1,18 @@
+<!-- @dsCard group="Ações" height=96 -->
+<style>
+  body{margin:0;background:var(--bg);font-family:var(--font-ui);}
+  .row{display:flex;gap:var(--space-8);align-items:center;padding:var(--space-16);flex-wrap:wrap}
+  .b{font:inherit;font-size:12.5px;min-height:var(--size-control);padding:0 var(--space-14);border-radius:var(--radius-button);border:1px solid transparent;cursor:pointer;display:inline-flex;align-items:center}
+  .p{background:var(--text);color:var(--bg);font-weight:600}
+  .s{background:transparent;color:var(--text);border-color:var(--border-strong);padding:0 var(--space-12)}
+  .t{background:transparent;color:var(--text-secondary);padding:0 var(--space-8)}
+  .i{width:28px;height:28px;padding:0;justify-content:center;background:transparent;color:var(--text-secondary);border-radius:var(--radius-segment)}
+  .d{opacity:.45;cursor:default}
+</style>
+<div class="row">
+  <button class="b p">Salvar e aplicar</button>
+  <button class="b s">Trocar imagem…</button>
+  <button class="b t">+ Adicionar ação</button>
+  <button class="b i" aria-label="Editar código"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg></button>
+  <button class="b p d" disabled>Aplicar</button>
+</div>

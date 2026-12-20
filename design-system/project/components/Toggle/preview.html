@@ -1,0 +1,14 @@
+<!-- @dsCard group="Controles" height=110 -->
+<style>
+  body{margin:0;background:var(--bg);font-family:var(--font-ui);padding:var(--space-16);display:grid;gap:var(--space-12);font-size:13px;color:var(--text)}
+  .row{display:flex;align-items:center;gap:var(--space-10)}
+  .sw{width:40px;height:24px;border-radius:12px;border:2px solid var(--border-strong);background:var(--surface2);position:relative;box-sizing:border-box}
+  .sw::after{content:"";position:absolute;width:12px;height:12px;border-radius:6px;background:var(--text-muted);top:4px;left:4px}
+  .sw.on{background:var(--text);border-color:var(--text)}
+  .sw.on::after{background:var(--bg);width:16px;height:16px;top:2px;left:18px;border-radius:8px}
+  .cb{width:16px;height:16px;border-radius:3px;border:1.5px solid var(--text-dim);box-sizing:border-box;display:grid;place-items:center}
+  .cb.on{background:var(--text);border-color:var(--text)}
+</style>
+<div class="row"><span class="sw on"></span>Mostrar uma tela de carregamento quando o app abre</div>
+<div class="row"><span class="sw"></span>Ativar links diretos</div>
+<div class="row"><span class="cb on"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--bg)" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg></span>Android <span class="cb"></span>Web</div>

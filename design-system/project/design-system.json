@@ -1,0 +1,63 @@
+{
+  "v": 3,
+  "layout": "files",
+  "createdOnFiles": { "v": 1, "at": "2026-11-20T23:10:00Z" },
+  "title": "Flutteryx",
+  "namespace": "Flutteryx",
+  "libraries": [],
+  "sections": {},
+  "groups": ["Logos", "Screens"],
+  "assetGroups": {
+    "Logos": {
+      "name": "Logos",
+      "tile": "m",
+      "order": ["flutteryx_icon.svg", "flutteryx_icon_1024.png"],
+      "files": {
+        "flutteryx_icon.svg": { "name": "flutteryx_icon.svg", "blob": "944e45e3ce11a77fb5ddd4027822655c", "size": 548, "type": "image/svg+xml" },
+        "flutteryx_icon_1024.png": { "name": "flutteryx_icon_1024.png", "blob": "deac28910e951365954e3024ae7da23a", "size": 56595, "type": "image/png" }
+      }
+    },
+    "Screens": {
+      "name": "Screens",
+      "tile": "l",
+      "order": [
+        "editor_nav_app.png",
+        "ai_tab_dark.png",
+        "ai_tab_light.png",
+        "home.png",
+        "home_project_menu.png",
+        "home_new_project.png",
+        "flow_editor.png",
+        "color_picker.png",
+        "app_settings_theme.png",
+        "settings_tabs.png",
+        "code_popup.png",
+        "welcome_1.png",
+        "update_dialog.png"
+      ],
+      "files": {
+        "editor_nav_app.png": { "name": "editor_nav_app.png", "blob": "fdf4fe1e092f5584ea2c2ad5bddbfd36", "size": 102868, "type": "image/png" },
+        "ai_tab_dark.png": { "name": "ai_tab_dark.png", "blob": "a49bb2ce17c049a810a7b54216b19383", "size": 79255, "type": "image/png" },
+        "ai_tab_light.png": { "name": "ai_tab_light.png", "blob": "0a15cc76e9aa5e9361349db55934245d", "size": 79436, "type": "image/png" },
+        "home.png": { "name": "home.png", "blob": "ae910aea7e69839219d70686d2cb46e5", "size": 44577, "type": "image/png" },
+        "home_project_menu.png": { "name": "home_project_menu.png", "blob": "0cf63dda01ccb4c6933a693685d7e1ef", "size": 47744, "type": "image/png" },
+        "home_new_project.png": { "name": "home_new_project.png", "blob": "34ee577b691cbd0154cb9b5213b61e45", "size": 56832, "type": "image/png" },
+        "flow_editor.png": { "name": "flow_editor.png", "blob": "dd027c68c843b1fc1ee51a889ae6d9fe", "size": 46674, "type": "image/png" },
+        "color_picker.png": { "name": "color_picker.png", "blob": "fedba6da6e9a9aa830d7222348bc2f47", "size": 97228, "type": "image/png" },
+        "app_settings_theme.png": { "name": "app_settings_theme.png", "blob": "4b9ff2905581783570b0361587ed8bea", "size": 104125, "type": "image/png" },
+        "settings_tabs.png": { "name": "settings_tabs.png", "blob": "7c66112023074aea01322af7506fc532", "size": 47631, "type": "image/png" },
+        "code_popup.png": { "name": "code_popup.png", "blob": "e999c47a8bfe446ef2f463fe6b875b02", "size": 31421, "type": "image/png" },
+        "welcome_1.png": { "name": "welcome_1.png", "blob": "9dc42a2d821c24488296d49b474ad0ff", "size": 49790, "type": "image/png" },
+        "update_dialog.png": { "name": "update_dialog.png", "blob": "950ebf745d5ba3b289006e3babf9934d", "size": 37985, "type": "image/png" }
+      }
+    }
+  },
+  "blobs": {},
+  "docs": { "sections": [] },
+  "lastChange": {
+    "by": "Antony",
+    "at": "2026-11-20T23:10:00Z",
+    "via": "Claude Code",
+    "note": "Sistema criado a partir de lib/app/theme.dart, lib/app/ui_kit.dart e DESIGN.md, com capturas novas do app."
+  }
+}

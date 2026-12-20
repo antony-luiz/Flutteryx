@@ -1,0 +1,13 @@
+<!-- @dsCard group="Navegação" height=150 -->
+<style>
+  body{margin:0;background:var(--bg);font-family:var(--font-ui)}
+  .rail{width:var(--size-rail);border-right:1px solid var(--border);padding:var(--space-8) 0;display:grid;gap:4px;justify-items:center}
+  .it{width:var(--size-rail-item);height:var(--size-rail-item);border-radius:var(--radius-group);display:grid;place-items:center;color:var(--text-muted);position:relative}
+  .it.on{background:var(--selected);color:var(--text-strong)}
+  .it.on::before{content:"";position:absolute;left:-9px;width:2px;height:18px;border-radius:1px;background:var(--accent)}
+</style>
+<div class="rail">
+  <div class="it on"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></div>
+  <div class="it"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg></div>
+  <div class="it"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h10M4 18h16"/></svg></div>
+</div>

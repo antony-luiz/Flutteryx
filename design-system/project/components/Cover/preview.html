@@ -1,0 +1,42 @@
+<!-- @dsCard height=288 -->
+<style>
+  html,body{margin:0;background:var(--bg)}
+  .cv{position:relative;width:960px;height:288px;overflow:hidden;font-family:var(--font-ui)}
+  svg{position:absolute;inset:0}
+  .canvas{fill:var(--canvas)}
+  .dot{fill:var(--text-dim)}
+  .light{fill:var(--text)}
+  .accent{fill:var(--accent)}
+  .grey{fill:var(--text-secondary)}
+  .frame{fill:none;stroke:var(--border-strong);stroke-width:1}
+  .r12{rx:var(--radius-dialog)}
+  .r9{rx:var(--radius-group)}
+  .r7{rx:var(--radius-button)}
+  .name{position:absolute;left:48px;bottom:56px;max-width:440px;margin:0;font-size:80px;line-height:.95;font-weight:600;letter-spacing:-1.6px;color:var(--text)}
+  .tag{position:absolute;left:50px;bottom:30px;max-width:440px;margin:0;font-size:13px;color:var(--text-muted)}
+</style>
+<div class="cv">
+  <!--
+    blocks: text (light slab 208x208, radius-dialog), accent (112x112, radius-group), text-secondary (112x48, radius-button) on a canvas field (480x288)
+    arrangement: one tall slab with two satellites on the editor's canvas, bleeding off the top and right edges
+    pattern: dot grid, the canvas's own grid ("canvas with dots every 18px" in the README) at space-canvas-grid, in text-dim
+    steps and radii: space-canvas-grid 18, space-16, space-14; radius-dialog 12, radius-group 9, radius-button 7
+  -->
+  <svg width="960" height="288" viewBox="0 0 960 288" aria-hidden="true">
+    <rect class="canvas" x="480" y="0" width="480" height="288"/>
+    <g>
+      <circle class="dot" cx="498" cy="18" r="1.5"/><circle class="dot" cx="516" cy="18" r="1.5"/><circle class="dot" cx="534" cy="18" r="1.5"/><circle class="dot" cx="552" cy="18" r="1.5"/><circle class="dot" cx="570" cy="18" r="1.5"/><circle class="dot" cx="588" cy="18" r="1.5"/>
+      <circle class="dot" cx="498" cy="36" r="1.5"/><circle class="dot" cx="516" cy="36" r="1.5"/><circle class="dot" cx="534" cy="36" r="1.5"/><circle class="dot" cx="552" cy="36" r="1.5"/><circle class="dot" cx="570" cy="36" r="1.5"/><circle class="dot" cx="588" cy="36" r="1.5"/>
+      <circle class="dot" cx="498" cy="54" r="1.5"/><circle class="dot" cx="516" cy="54" r="1.5"/><circle class="dot" cx="534" cy="54" r="1.5"/><circle class="dot" cx="552" cy="54" r="1.5"/><circle class="dot" cx="570" cy="54" r="1.5"/><circle class="dot" cx="588" cy="54" r="1.5"/>
+      <circle class="dot" cx="498" cy="234" r="1.5"/><circle class="dot" cx="516" cy="234" r="1.5"/><circle class="dot" cx="534" cy="234" r="1.5"/><circle class="dot" cx="552" cy="234" r="1.5"/><circle class="dot" cx="570" cy="234" r="1.5"/><circle class="dot" cx="588" cy="234" r="1.5"/>
+      <circle class="dot" cx="498" cy="252" r="1.5"/><circle class="dot" cx="516" cy="252" r="1.5"/><circle class="dot" cx="534" cy="252" r="1.5"/><circle class="dot" cx="552" cy="252" r="1.5"/><circle class="dot" cx="570" cy="252" r="1.5"/><circle class="dot" cx="588" cy="252" r="1.5"/>
+      <circle class="dot" cx="498" cy="270" r="1.5"/><circle class="dot" cx="516" cy="270" r="1.5"/><circle class="dot" cx="534" cy="270" r="1.5"/><circle class="dot" cx="552" cy="270" r="1.5"/><circle class="dot" cx="570" cy="270" r="1.5"/><circle class="dot" cx="588" cy="270" r="1.5"/>
+    </g>
+    <rect class="frame" x="480.5" y="0.5" width="479" height="287"/>
+    <rect class="light r12" x="624" y="-24" width="208" height="208"/>
+    <rect class="accent r9" x="848" y="200" width="112" height="112"/>
+    <rect class="grey r7" x="624" y="200" width="112" height="48"/>
+  </svg>
+  <h1 class="name">Flutteryx</h1>
+  <p class="tag">Editor visual de Flutter: quieto, quase preto, um único acento.</p>
+</div>
