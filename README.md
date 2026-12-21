@@ -1,18 +1,18 @@
 <div align="center">
 
-<a href="https://flutteryx.com"><img src="docs/github/logo.svg" width="88" height="88" alt="Flutteryx logo"></a>
+<a href="https://antonyluiz.dev/flutteryx"><img src="docs/github/logo.svg" width="88" height="88" alt="Flutteryx logo"></a>
 
 # Flutteryx
 
 **You design. Flutteryx writes.**<br>
 A free, open-source visual editor for building Flutter apps on Windows. Everything becomes real Dart code in your project.
 
-[**Download**](https://flutteryx.com/download) · [**Website**](https://flutteryx.com) · [**Documentation**](https://flutteryx.com/docs) · [**Support**](https://flutteryx.com/support) · [Português](README.pt-BR.md)
+[**Download**](https://antonyluiz.dev/flutteryx/download) · [**Website**](https://antonyluiz.dev/flutteryx) · [**Documentation**](https://antonyluiz.dev/flutteryx/docs) · [**Support**](https://antonyluiz.dev/flutteryx/support) · [Português](README.pt-BR.md)
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-51cade?style=flat-square)](LICENSE)
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-24262b?style=flat-square)](https://flutteryx.com/download)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-24262b?style=flat-square)](https://antonyluiz.dev/flutteryx/download)
 [![Flutter](https://img.shields.io/badge/built%20with-Flutter-24262b?style=flat-square&logo=flutter)](https://flutter.dev)
-[![Website](https://img.shields.io/badge/website-flutteryx.com-24262b?style=flat-square)](https://flutteryx.com)
+[![Website](https://img.shields.io/badge/website-antonyluiz.dev%2Fflutteryx-24262b?style=flat-square)](https://antonyluiz.dev/flutteryx)
 
 <img src="docs/media/preview-en.gif" alt="Dragging a button onto the page, editing it and previewing on phone, tablet and desktop" width="820">
 
@@ -75,7 +75,7 @@ Ask Claude Code, Codex, Gemini or OpenRouter for a screen or a fix inside the ed
 - **Configure and publish**: platforms (Android, iOS, Web, Windows, macOS, Linux), one-click web publishing, deep links, languages, permissions, push notifications, APK and App Bundle.
 - **Projects and safety**: 5 ready app templates, daily project versions, push to GitHub, undo and a backup before every save. Flutteryx installs Flutter for you.
 
-See every feature step by step in the **[documentation](https://flutteryx.com/docs)**.
+See every feature step by step in the **[documentation](https://antonyluiz.dev/flutteryx/docs)**.
 
 ## Why Flutteryx
 
@@ -88,7 +88,7 @@ See every feature step by step in the **[documentation](https://flutteryx.com/do
 
 ## Get started
 
-1. **Download** the installer at **[flutteryx.com/download](https://flutteryx.com/download)** (Windows 10 or 11, 64-bit).
+1. **Download** the installer at **[antonyluiz.dev/flutteryx/download](https://antonyluiz.dev/flutteryx/download)** (Windows 10 or 11, 64-bit).
 2. Open it. If Windows shows "Windows protected your PC", click **More info** › **Run anyway**.
 3. On first launch, Flutteryx installs Flutter and the tools you choose.
 4. Create a project from a template or open your own Flutter project.
