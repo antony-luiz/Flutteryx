@@ -3377,7 +3377,8 @@ const enStrings = <String, String>{
   'Sem conexão com o servidor. Verifique a internet e tente de novo.':
       'No connection to the server. Check the internet and try again.',
   'Seu e-mail (para a resposta)': 'Your email (for the reply)',
-  'Use "Reportar erro" na tela inicial, no editor ou em Configurações › Sobre. O Flutteryx envia os detalhes para resolvermos, e respondemos no seu e-mail.': 'Use "Report a bug" on the home screen, in the editor or in Settings › About. Flutteryx sends the details so we can fix it, and we reply by email.',
+  'Abra uma issue em github.com/antony-luiz/Flutteryx ou use "Suporte" na tela inicial.':
+      'Open an issue at github.com/antony-luiz/Flutteryx or use "Support" on the home screen.',
   'Você já enviou vários reportes hoje. Tente de novo amanhã, ou escreva para o suporte.':
       'You have already sent several reports today. Try again tomorrow, or write to support.',
   'Baixando o adb (ferramentas do Android, ~7 MB) para procurar celulares…':

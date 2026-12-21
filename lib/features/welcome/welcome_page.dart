@@ -235,8 +235,7 @@ class _WelcomePageState extends ConsumerState<WelcomePage> {
           TablerIcons.message_report,
           tr('Achou um erro? Conte pra gente'),
           tr(
-            'Use "Reportar erro" na tela inicial, no editor ou em Configurações › Sobre. '
-            'O Flutteryx envia os detalhes para resolvermos, e respondemos no seu e-mail.',
+            'Abra uma issue em github.com/antony-luiz/Flutteryx ou use "Suporte" na tela inicial.',
           ),
         ),
         _nav(next: tr('Começar')),
